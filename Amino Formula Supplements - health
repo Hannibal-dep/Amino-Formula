@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Advanced Amino Formula | Suplemento para Memória, Foco e Massa Muscular</title>
+    <meta name="description" content="Melhore sua memória, concentração e mantenha massa muscular com a fórmula avançada de aminoácidos. 100% natural. Envio para Europa e América.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .trust-badge {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .trust-badge {
+                font-size: 11px;
+                gap: 10px;
+                margin-top: 10px;
+            }
+            .header .container {
+                flex-direction: column;
+            }
+        }
+
+        /* Main Content */
+        .main {
+            padding: 50px 0;
+        }
+
+        .hero {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            padding: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                padding: 30px;
+                text-align: center;
+            }
+        }
+
+        .hero-content h1 {
+            font-size: 38px;
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 28px;
+            }
+        }
+
+        .hero-content .highlight {
+            color: #667eea;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .benefits {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .benefits li {
+            margin-bottom: 12px;
+            padding-left: 28px;
+            position: relative;
+        }
+
+        .benefits li:before {
+            content: "✓";
+            color: #4caf50;
+            font-weight: bold;
+            font-size: 18px;
+            position: absolute;
+            left: 0;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            text-align: center;
+            margin-top: 10px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .price {
+            margin-top: 20px;
+            font-size: 28px;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 20px;
+        }
+
+        .new-price {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 32px;
+        }
+
+        /* Seções */
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #1a1a2e;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 24px;
+            }
+            .section {
+                padding: 25px;
+            }
+        }
+
+        .problem-solution {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .problem-solution {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .problem-box, .solution-box {
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .problem-box {
+            background: #fff5f5;
+            border-left: 4px solid #e74c3c;
+        }
+
+        .solution-box {
+            background: #f0f9ff;
+            border-left: 4px solid #4caf50;
+        }
+
+        .problem-box ul, .solution-box ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .problem-box li, .solution-box li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .problem-box li:before {
+            content: "❌";
+            position: absolute;
+            left: 0;
+        }
+
+        .solution-box li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .ingredient-card {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .ingredient-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .ingredient-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .ingredient-card h3 {
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .testimonial-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            position: relative;
+        }
+
+        .testimonial-card:before {
+            content: "“";
+            font-size: 60px;
+            color: #667eea;
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .guarantee-box {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 20px;
+        }
+
+        .guarantee-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        /* CTA Final */
+        .final-cta {
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        .final-cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .final-cta h2 {
+                font-size: 28px;
+            }
+            .final-cta {
+                padding: 30px;
+            }
+        }
+
+        .final-cta .cta-button {
+            background: white;
+            color: #667eea;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .payment-icons {
+            margin-top: 20px;
+            font-size: 32px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a1a2e;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* Selos */
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .badge {
+            background: #f8f9fa;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        /* Countdown */
+        .countdown {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 12px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #d35400;
+        }
+
+        /* Timer */
+        .timer {
+            background: #1a1a2e;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .timer-numbers {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        /* Flag Icons */
+        .flags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">🧠 Advanced Amino Formula</div>
+            <div class="trust-badge">
+                <span>⭐ 4.8/5 (2.347 avaliações)</span>
+                <span>🚚 Envio para Europa & América</span>
+                <span>🔒 Compra Segura</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="countdown">
+                            🔥 OFERTA EXCLUSIVA: FRETE GRÁTIS + 35% OFF! 🔥
+                        </div>
+                        <h1>Recupere sua <span class="highlight">memória, foco</span> e mantenha sua <span class="highlight">massa muscular</span></h1>
+                        <p class="subtitle">Fórmula avançada de aminoácidos que age no cérebro e nos músculos. Perfeito para quem quer mente afiada e corpo forte.</p>
+                        <ul class="benefits">
+                            <li>✅ Melhora memória e concentração rapidamente</li>
+                            <li>✅ Aumenta energia mental e física</li>
+                            <li>✅ Auxilia na manutenção da massa muscular</li>
+                            <li>✅ Reduz cansaço e névoa cerebral</li>
+                            <li>✅ 100% natural, sem efeitos colaterais</li>
+                        </ul>
+                        <div class="price">
+                            <span class="old-price">€125.55</span>
+                            <span class="new-price"> €71.43</span>
+                        </div>
+                        <a href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=AnibalJoaoGuilengue" class="cta-button" target="_blank">🔥 COMPRAR COM DESCONTO AGORA</a>
+                        <div class="flags">
+                            🇪🇺 🇺🇸 🇨🇦 🇧🇷 🇵🇹 🇪🇸
+                        </div>
+                        <div class="badges" style="margin-top: 20px;">
+                            <span class="badge">✅ Entrega Rápida</span>
+                            <span class="badge">💰 30 Dias de Garantia</span>
+                            <span class="badge">🌿 100% Natural</span>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://www.advancedbionutritionals.com/images/products/advanced-amino-large.png" alt="Advanced Amino Formula" onerror="this.src='https://via.placeholder.com/400x400?text=Advanced+Amino+Formula'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Problema/Solução -->
+            <div class="section">
+                <h2 class="section-title">Você também sofre com isso?</h2>
+                <div class="problem-solution">
+                    <div class="problem-box">
+                        <h3>❌ Sinais de que seu corpo e mente precisam de ajuda:</h3>
+                        <ul>
+                            <li>Esquece nomes e compromissos importantes</li>
+                            <li>Dificuldade de concentração no trabalho</li>
+                            <li>Cansaço mental no meio do dia</li>
+                            <li>Perda de massa muscular com a idade</li>
+                            <li>Falta de energia para atividades físicas</li>
+                            <li>Sensação de "cérebro travado"</li>
+                        </ul>
+                    </div>
+                    <div class="solution-box">
+                        <h3>✅ Com Advanced Amino Formula você terá:</h3>
+                        <ul>
+                            <li>Memória mais nítida e rápida</li>
+                            <li>Foco intenso por horas</li>
+                            <li>Energia mental e física duradoura</li>
+                            <li>Manutenção da massa muscular magra</li>
+                            <li>Clareza mental desde o primeiro dia</li>
+                            <li>Recuperação muscular mais rápida</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ingredientes -->
+            <div class="section">
+                <h2 class="section-title">🧪 Fórmula exclusiva com os melhores ingredientes</h2>
+                <div class="ingredients-grid">
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">💪</div>
+                        <h3>Aminoácidos Essenciais</h3>
+                        <p>Os 8 aminoácidos que seu corpo não produz. Essenciais para músculos fortes e função cerebral adequada.</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">🧠</div>
+                        <h3>Bacopa Monnieri</h3>
+                        <p>Estimula a regeneração neuronal e melhora a memória de longo prazo. Usada há séculos na medicina ayurvédica.</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">⚡</div>
+                        <h3>Fosfatidilserina</h3>
+                        <p>Reduz o estresse cognitivo e protege as células cerebrais. Essencial para a comunicação entre neurônios.</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">🌿</div>
+                        <h3>Rhodiola Rosea</h3>
+                        <p>Aumenta a resistência mental e combate a fadiga. Perfeito para dias de alta demanda cognitiva e física.</p>
+                    </div>
+                </div>
+                <div class="badges" style="margin-top: 30px;">
+                    <span class="badge">🌱 Sem Glúten</span>
+                    <span class="badge">🥛 Sem Lactose</span>
+                    <span class="badge">🌿 Sem OGM</span>
+                    <span class="badge">🇺🇸 Produzido nos EUA</span>
+                </div>
+            </div>
+
+            <!-- Depoimentos -->
+            <div class="section">
+                <h2 class="section-title">⭐ Mais de 15 mil pessoas já transformaram sua saúde</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Em 2 semanas já percebi diferença. Consigo trabalhar horas seguidas sem aquela névoa mental. Minha produtividade aumentou muito e ainda ganhei mais disposição para treinar!"</p>
+                        <p class="testimonial-author">– Carlos M., 52 anos, Espanha</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Me surpreendi com os resultados. Minha memória melhorou, durmo melhor e me sinto mais disposta durante o dia. Percebi que meus músculos estão mais definidos também."</p>
+                        <p class="testimonial-author">– Mariana S., 44 anos, Portugal</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Sou atleta amador e sentia muita fadiga. Esse suplemento me deu mais energia, melhorei meu tempo nos treinos e minha concentração nas provas está muito melhor!"</p>
+                        <p class="testimonial-author">– João P., 38 anos, Brasil</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Para quem é indicado -->
+            <div class="section">
+                <h2 class="section-title">👥 Para quem é o Advanced Amino Formula?</h2>
+                <div class="ingredients-grid">
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">👨‍💼</div>
+                        <h3>Profissionais</h3>
+                        <p>Que precisam de foco máximo e produtividade no trabalho</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">🎓</div>
+                        <h3>Estudantes</h3>
+                        <p>Que querem melhorar a memória e concentração para os estudos</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">🏃‍♂️</div>
+                        <h3>Atletas</h3>
+                        <p>Que buscam mais energia e manutenção muscular</p>
+                    </div>
+                    <div class="ingredient-card">
+                        <div class="ingredient-icon">👴</div>
+                        <h3>50+</h3>
+                        <p>Que querem manter a mente ativa e o corpo forte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Garantia -->
+            <div class="section">
+                <div class="guarantee-box">
+                    <div class="guarantee-icon">🔒</div>
+                    <h2>Garantia de 30 dias ou seu dinheiro de volta!</h2>
+                    <p style="font-size: 18px; margin-top: 15px;">Experimente o produto por 30 dias. Se não sentir diferença na sua memória, foco ou energia, devolvemos 100% do seu dinheiro.</p>
+                    <p style="margin-top: 10px;"><strong>Sem perguntas, sem burocracia. Sua satisfação é garantida!</strong></p>
+                </div>
+            </div>
+
+            <!-- CTA Final -->
+            <div class="final-cta">
+                <h2>🚀 Não espere mais para transformar sua saúde</h2>
+                <p style="font-size: 18px; margin-bottom: 20px;">Aproveite o desconto especial e comece hoje mesmo a recuperar sua memória, foco e energia!</p>
+                <div class="price" style="color: white;">
+                    <span class="old-price" style="color: rgba(255,255,255,0.7);">€125.55</span>
+                    <span class="new-price" style="color: #ffd700; font-size: 38px;"> €71.43</span>
+                </div>
+                <a href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=AnibalJoaoGuilengue" class="cta-button" target="_blank">🎯 GARANTIR MEU FRASCO AGORA</a>
+                <div class="payment-icons">
+                    💳 Visa • Mastercard • Amex • PayPal • 🔒
+                </div>
+                <p style="margin-top: 20px; font-size: 14px;">*Enviamos para toda Europa, América do Norte, América do Sul e mais de 100 países. Parcelamento disponível.</p>
+                <div class="flags">
+                    🇵🇹 🇧🇷 🇪🇸 🇫🇷 🇩🇪 🇮🇹 🇬🇧 🇺🇸 🇨🇦 🇦🇷 🇨🇱 🇲🇽
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="margin-bottom: 20px;">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Contato</a>
+                <a href="#">Sobre Nós</a>
+            </div>
+            <div class="badges" style="background: transparent; justify-content: center;">
+                <span class="badge" style="background: rgba(255,255,255,0.1);">🛡️ Site 100% Seguro</span>
+                <span class="badge" style="background: rgba(255,255,255,0.1);">📦 Envio Rastreado</span>
+                <span class="badge" style="background: rgba(255,255,255,0.1);">💰 Compra Protegida</span>
+                <span class="badge" style="background: rgba(255,255,255,0.1);">⭐ 4.8/5 Estrelas</span>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Advanced Amino Formula. Todos os direitos reservados.</p>
+                <p style="font-size: 12px; margin-top: 10px;">*Este produto não substitui o acompanhamento médico. Consulte seu médico antes de iniciar qualquer suplementação. Resultados podem variar de pessoa para pessoa.</p>
+                <p style="font-size: 12px; margin-top: 5px;">Afiliado Oficial: Anibal João Guilengue</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Script para rastrear clique nos botões (para Google Ads e Analytics)
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function() {
+                console.log('✅ Clique no botão de compra registrado');
+                
+                // Se você tiver Google Analytics configurado
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'conversion', {
+                        'send_to': 'AW-SEU_ID_DE_CONVERSAO/SEU_LABEL'
+                    });
+                }
+                
+                // Se você tiver Facebook Pixel
+                if (typeof fbq !== 'undefined') {
+                    fbq('track', 'Lead');
+                }
+            });
+        });
+        
+        // Scroll suave para âncoras (se necessário)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
